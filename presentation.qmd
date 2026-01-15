@@ -1,36 +1,42 @@
 ---
-title: "R for Social Scientists"
-author: "Alexandre Changenet"
+title: "Software Carpentry - R"
+author: "Christine Stawitz (slides from Alexandre Changenet)"
 format: revealjs
 self-contained: true
 ---
 
 ## Orientation
 
-**Instructor**: Alexandre Changenet (Research Data Science Service)
+**Instructor**: Christine Stawitz (Research Software Engineering
+Service)
 
 <br/>
 
-**Helper**: Christine Stawitz (Research Software Engineering Service)
+**Helper**: Maryam Imran (Inflammation and Ageing)
 
 **Helper**: Kiran Phalke (Research Software Engineering Service)
+
+**Helper**: Alexandre Changenet (Research Data Science Service)
 
 <br/><br/>
 
 ## Orientation
 
-[**Orientation Document**](https://tinyurl.com/r-soc-UOB){preview-link="true"}: https://tinyurl.com/r-soc-UOB
+[**Orientation Document**](https://pad.carpentries.org/2025-11-25-bham-r-intro){preview-link="true"}: https://tinyurl.com/bham-rswc
 
-![Orientation document QR code](img/r-soc-UOB.svg){fig-align="center"}
+![Orientation document QR code](img/bham-rswc-qr.svg){fig-align="center"}
+```{r}
+
+```
 
 Please have this document opened at all time or save the link. 
 
 ## Advanced Research Computing
 
-> The people who bring you BEAR **Birmingham Environment for academic research**
+> Birmingham Environment for Academic Research (BEAR)
 
 -   Research Data Storage
--   High Performance Computing (BluBEAR)
+-   High Performance Computing (BlueBEAR)
 -   Advice, coding, coaching and support for researchers
 -   Drop-in sessions
 
@@ -44,12 +50,12 @@ p { text-align: left; }
 
 <br/>
 
-**Session 1:** Wednesday 22nd October 13:00 - 16:00
+**Session 1:** Tuesday 25th November 10:00 - 13:00
 
-**Session 2:** Thursday 23rd October 9:30 - 12:30
+**Session 2:** Wednesday 26th November 13:00 - 16:00
 
-[Detailed agenda](https://tinyurl.com/r-soc-UOB-agenda){preview-link="true"}: 
-https://tinyurl.com/r-soc-UOB-agenda
+[Detailed agenda](https://tinyurl.com/bham-rswc-agenda){preview-link="true"}: 
+https://tinyurl.com/bham-rswc-agenda 
 
 <br/>
 
@@ -59,13 +65,13 @@ https://tinyurl.com/r-soc-UOB-agenda
 
 ## Course Materials
 
-> The [**Course Materials**](https://datacarpentry.github.io/r-socialsci/){preview-link="true"} were written by [**Data Carpentry**](https://datacarpentry.org/){preview-link="true"}
+> The [**Course Materials**](https://bham-carpentries.github.io/2024-11-26-r-intro/index.html){preview-link="true"} were adapted from [**Software Carpentry**](https://swcarpentry.github.io/r-novice-gapminder/index.html){preview-link="true"}
 
 -   No prior knowledge of R assumed
--   Focus on concepts, skills, and tools for working with data in R (not statistics)
+-   Focus on concepts, skills, and tools for software development in R (not statistics)
 -   The aim is to teach you enough to know how to find out more
 
-- See [**Course Materials**](https://datacarpentry.github.io/r-socialsci/)
+- See [**Course Materials**](https://bham-carpentries.github.io/2024-11-26-r-intro/index.html)
 
 ## The Carpentries
 
@@ -77,7 +83,7 @@ https://tinyurl.com/r-soc-UOB-agenda
 
 Code of Conduct and how to file a report:
 
-- At the top of the Etherpad (line 20)
+- At the top of the Etherpad (line 18)
 - In the detailed agenda of the workshop
 
 
@@ -114,7 +120,7 @@ Code of Conduct and how to file a report:
 
 ## Teaching Methods
 
-> The [**Course Materials**](https://datacarpentry.github.io/r-socialsci/){preview-link="true"} were written by [**Data Carpentry**](https://datacarpentry.org/){preview-link="true"}
+> The [**Course Materials**](https://bham-carpentries.github.io/2024-11-26-r-intro/index.html){preview-link="true"} were written by [**Software Carpentry**](https://software-carpentry.org/lessons/index.html){preview-link="true"} and adapted by Kamilla Kopec-Harding
 
 -   These are the only slides
 -   Code-along with the instructor
@@ -145,6 +151,6 @@ p { text-align: left; }
 
 ![Bear Feedback form](img/feedbackform.png){fig-align="center"}
 
-* [**BEAR Feedback form**](https://tinyurl.com/r-soc-fform){preview-link="true"}: https://tinyurl.com/r-soc-fform
+* [**BEAR Feedback form**](https://forms.office.com/e/FcbV9X2cJX){preview-link="true"}: https://forms.office.com/e/FcbV9X2cJX
 
 
